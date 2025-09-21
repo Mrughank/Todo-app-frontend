@@ -1,0 +1,158 @@
+/* Appname.css */
+/* 
+.app-heading {  
+font-weight: 700;
+font-size: 45px;
+margin: 10px;
+margin-bottom: 20px;
+
+}
+
+input {
+    width: 100%;
+
+}
+
+.mg-row{
+    margin: 30px 5px;
+}
+
+.mg-button{
+    min-width: 80px;
+} */
+
+
+
+/* Appname.css */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #f9f9f9, #e0f7fa);
+  min-height: 100vh;
+}
+/* Appname.css */
+
+/* Smooth background & global setup */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 40px;
+}
+
+/* Stylish Heading */
+.app-heading {
+  font-size: 54px;
+  font-weight: 900;
+  text-align: center;
+  letter-spacing: 1px;
+  color: transparent;
+  background: linear-gradient(90deg, #ff6ec4, #7873f5);
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: gradientShift 8s ease infinite;
+  position: relative;
+  z-index: 1;
+}
+
+.app-heading::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 160px;
+  height: 20px;
+  background: radial-gradient(circle, rgba(255,110,196,0.3), transparent 70%);
+  filter: blur(12px);
+  z-index: -1;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Container Spacing */
+.mg-row {
+  margin: 30px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Glassmorphic Input */
+input {
+  width: 100%;
+  max-width: 500px;
+  padding: 16px 24px;
+  font-size: 16px;
+  border: 1px solid rgba(255,255,255,0.4);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.08);
+  color: #2c3e50;
+  transition: all 0.3s ease;
+}
+
+input::placeholder {
+  color: #7f8c8d;
+  font-style: italic;
+}
+
+input:focus {
+  outline: none;
+  border: 1px solid #8e44ad;
+  background: rgba(255,255,255,0.5);
+  box-shadow: 0 10px 25px rgba(142, 68, 173, 0.2);
+}
+
+/* Neon Button Style */
+.mg-button {
+  padding: 14px 28px;
+  background: linear-gradient(135deg, #00f260, #0575e6);
+  border: none;
+  border-radius: 14px;
+  color: white;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.mg-button::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 200%;
+  height: 100%;
+  background: linear-gradient(120deg, rgba(255,255,255,0.2), transparent);
+  transition: left 0.6s ease;
+  z-index: 0;
+}
+
+.mg-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(0, 242, 96, 0.4);
+}
+
+.mg-button:hover::after {
+  left: 100%;
+}
+
+
